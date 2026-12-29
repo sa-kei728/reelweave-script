@@ -41,7 +41,30 @@ The original tool: Claude Code
 - Do not build again what the original tool has. Add only the decisions about how to adjust it, and the conversion to the data that is passed on.
 - Keep a way to hand settings to the original tool as they are.
 - Record the version in use, and make it possible to replace the tool with another one.
-- Check the terms and the license of the original tool before using it, and write them here. This has not been checked yet.
+- Check the terms and the license of the original tool before using it, and write them in [Terms of the original tool](#terms-of-the-original-tool).
+
+## Terms of the original tool
+
+Checked in the official documents on 2026-12-30. This is not legal advice. Check them again before using the tool.
+
+| Checked | Result | Source |
+|---|---|---|
+| Conditions of use | The consumer terms apply to personal plans (Free, Pro, Max, Ultra), and the commercial terms to Team, Enterprise, and the API. The usage policy applies to both | [Legal and compliance](https://code.claude.com/docs/en/legal-and-compliance) |
+| Calls from a program | The consumer terms forbid automated access, except with an API key or where it is explicitly permitted. The official documents, on the other hand, describe how to use `claude -p` from scripts. The limits of personal plans assume ordinary use by one person | [Consumer terms](https://www.anthropic.com/legal/consumer-terms) (effective 2025-10-08), [Run Claude Code programmatically](https://code.claude.com/docs/en/headless), [Legal and compliance](https://code.claude.com/docs/en/legal-and-compliance) |
+| Use by other people | A tool may not send requests with a personal plan on behalf of its users, or keep their login information. Users may log in to an unmodified Claude Code themselves. Shipping it in a product, or running it inside one, requires agreeing to the commercial terms | [Legal and compliance](https://code.claude.com/docs/en/legal-and-compliance) |
+| Rights to the script | As long as the terms are followed, the rights of Anthropic to the output pass to the user. The user is responsible for having the rights to the input, and for checking that the output is correct | [Consumer terms](https://www.anthropic.com/legal/consumer-terms), [Commercial terms](https://www.anthropic.com/legal/commercial-terms) (effective 2025-06-17) |
+| Handling of the input | With a personal plan, it may be used to train models unless the user opts out in the settings. Even then, feedback and what is flagged for a safety review are used. Under the commercial terms, it is not used for training | [Consumer terms](https://www.anthropic.com/legal/consumer-terms), [Commercial terms](https://www.anthropic.com/legal/commercial-terms) |
+| Saying that AI was used | Pretending to be a real person, or making up a person, to mislead people about who made something or to make them take an AI for a human is forbidden. No rule that asks for a notice on the script of a video was found in what was read | [Usage policy](https://www.anthropic.com/legal/aup) (effective 2026-12-08) |
+
+This leads to the following.
+
+- Do not put Claude Code into this repository. Users install it themselves and log in with their own plan. This tool does not take login information.
+- Tell users that the notes of the person who recorded it are sent to Anthropic.
+
+Not clear from the documents:
+
+- Whether calling `claude -p` from this tool with a personal plan counts as "explicitly permitted". It was read as permitted, because the official documents describe it, but no sentence says so.
+- Whether this tool, once other people use it, counts as a "product or service" that needs an API key.
 
 ## Rules to keep
 
