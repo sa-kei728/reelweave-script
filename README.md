@@ -11,8 +11,10 @@ Scripts. It writes the text of live commentary, explanations, and small talk.
 
 ## Data passed on
 
-- **Takes:** the structure, signals, notes of the person who recorded it, terms, and the settings of the speakers
-- **Gives:** the script (speaker, text, time to speak, evidence, and feeling)
+- **Takes:** the structure, the proposed cuts (optional), signals, terms and their readings, notes of the person who recorded it, and the settings of the speakers
+- **Gives:** the script (number of the sentence, speaker, text, time to speak, evidence, and feeling)
+
+The time to speak is in seconds of the original footage. The names and the contents follow [the shape of the data](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) in `reelweave-core` (Japanese).
 
 ## Required (rough draft)
 
