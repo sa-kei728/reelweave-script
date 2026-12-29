@@ -18,8 +18,8 @@ The time to speak is in seconds of the original footage. The names and the conte
 
 ## Required (rough draft)
 
-1. Give the evidence for each sentence.
-2. Make the speakers and their way of speaking changeable in the settings.
+1. Give the evidence for each sentence that states a fact. Do not write a fact without evidence. Mark the sentences that state no fact, such as reactions and calls to the viewer, as having no evidence.
+2. Make the speakers, their way of speaking, and who they speak to changeable in the settings.
 3. Write impressions and experiences of the person who recorded it only when they are in the notes.
 
 ## Not in scope
@@ -32,7 +32,29 @@ The time to speak is in seconds of the original footage. The names and the conte
 | To decide | How to decide it |
 |---|---|
 | The settings of the speakers | The plan of each subject |
-| The way of speaking that people like | The research "Know-how of videos that people like" |
+| The way of speaking that people like | The research "Know-how of videos that people like", and the response to the published sample |
+
+## To check with a sample made by hand
+
+These ways of writing are all still guesses, so they are not requirements.
+
+- Leave out the terms of the subject, instead of rephrasing them.
+- Speak as if explaining to someone watching next to you.
+- Say at the start what the challenge is, and what counts as success and failure.
+- Tell how hard it is in one sentence that viewers can try on the spot.
+- Do not say whether it succeeds until that scene.
+
+Count the following while making the sample.
+
+- Which sentences could not be given evidence, and how many were there?
+- How many sentences had a voice longer than the scene?
+
+Look at the following in the response of viewers after the sample is published.
+
+- How far did people watch? At which sentences did many of them stop?
+- What did the comments say about what is impressive, how hard it is, and the way of speaking?
+
+When there are too few views or comments to tell, leave it as a guess.
 
 ## Rules for a wrapper
 
