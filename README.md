@@ -1,29 +1,56 @@
-# <Project Name>
+# reelweave-script
 
 [日本語](README.ja.md)
 
-> One sentence: what this project does and who it is for.
+Scripts. It writes the text of live commentary, explanations, and small talk.
 
-## Overview
+> This is a rough draft of the requirements. There is no code yet. The overall structure is in [reelweave](https://github.com/sa-kei728/reelweave).
 
-Describe the problem this project solves and its main features.
+- **How it is built:** a wrapper of Claude Code
+- **Use on its own:** when you want only the text of an explanation for a video that you have.
 
-## Getting Started
+## Data passed on
 
-### Prerequisites
+- **Takes:** the structure, signals, notes of the person who recorded it, terms, and the settings of the speakers
+- **Gives:** the script (speaker, text, time to speak, evidence, and feeling)
 
-- List what must be installed first. For general development tools, see [docs/tools.md](docs/tools.md).
+## Required (rough draft)
 
-### Setup
+1. Give the evidence for each sentence.
+2. Make the speakers and their way of speaking changeable in the settings.
+3. Write impressions and experiences of the person who recorded it only when they are in the notes.
 
-```sh
-# Commands to install and run the project
-```
+## Not in scope
+
+- Making the voice.
+- Writing terms of a game into this repository.
+
+## Not decided yet
+
+| To decide | How to decide it |
+|---|---|
+| The settings of the speakers | The plan of each subject |
+| The way of speaking that people like | The research "Know-how of videos that people like" |
+
+## Rules for a wrapper
+
+The original tool: Claude Code
+
+- Do not build again what the original tool has. Add only the decisions about how to adjust it, and the conversion to the data that is passed on.
+- Keep a way to hand settings to the original tool as they are.
+- Record the version in use, and make it possible to replace the tool with another one.
+- Check the terms and the license of the original tool before using it, and write them here. This has not been checked yet.
+
+## Rules to keep
+
+- Depend only on `reelweave-core`. Do not load other features or the settings of the whole.
+- Take files in and give files out, so that it also runs on its own.
+- Make the tests pass with short footage of both DDR and Pokémon.
 
 ## Development
 
 ```sh
-# Commands to build, test, and lint
+python3 scripts/check_docs.py
 ```
 
 Instructions for coding agents are in [AGENTS.md](AGENTS.md).
@@ -34,8 +61,9 @@ Instructions for coding agents are in [AGENTS.md](AGENTS.md).
 - [Agent harness](docs/harness.md)
 - [Rules of development and maintenance](docs/rules.md)
 - [Security policy](SECURITY.md)
-- [Using this template](docs/template-usage.md) (delete after setup)
 
-## License
+## License and rights
 
-State the license, or that the project is not licensed for reuse.
+The license is not decided yet. You may read the contents, but reuse is not permitted.
+
+The names of other products and services written here, and the rights to them, belong to their respective owners. This project is unofficial, and has no connection with any of them.
